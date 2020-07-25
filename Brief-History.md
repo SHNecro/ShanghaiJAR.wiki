@@ -1,6 +1,6 @@
 Been seeing some confusion, so here's what I recall about the history of the original game + this.
 - The original creator (koki_thlal) releases the first few demo versions, entirely in Japanese
-- Around version 0.4, the game comes to the attention of English-speaking fans at TeamBN, who work with the creator to translate the game
+- Around version 0.3 (?), the game comes to the attention of English-speaking fans at TeamBN, who work with the creator to translate the game
 - (Sep 2018) A ci-en (patreon-like) page is opened for the game, and monthly builds are made available to patrons
     - Public releases (and English translations) are limited to milestones
 - (Dec 19 2018) All links from the ci-en disappear, and the game is announced to be cancelled
