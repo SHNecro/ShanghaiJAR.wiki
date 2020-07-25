@@ -1,1 +1,1 @@
-Welcome to the ShanghaiJAR wiki!
+# [[Brief History|Brief History]]
