@@ -1,0 +1,37 @@
+Been seeing some confusion, so here's what I recall about the history of the original game + this.
+- The original creator (koki_thlal) releases the first few demo versions, entirely in Japanese
+- Around version 0.4, the game comes to the attention of English-speaking fans at TeamBN, who work with the creator to translate the game
+- (Sep 2018) A ci-en (patreon-like) page is opened for the game, and monthly builds are made available to patrons
+    - Public releases (and English translations) are limited to milestones
+- (Dec 19 2018) All links from the ci-en disappear, and the game is announced to be cancelled
+    - The 0.504 monthly build was posted shortly before the links went down
+    - The latest public release (0.432) was still available on the older geocities site and other reuploads
+    - No official reason is given by the creator, but unconfirmed rumor from a translator is a Capcom C&D
+- (Jan 2019) An anonymous poster drops 0.502 on /jp/, containing the game up to just before the 2nd-to-last boss
+    - Content past 0.432 is only available in Japanese
+- (Jan-Mar 2019) An anonymous user (Anon A) datamines the game and modifies map files to enable fights for the final boss and postgame bosses
+- (Mar 2019) Another anonymous user (Anon B) drops a translated version of 0.502 (0.502e) on /jp/
+    - The translation was done by proofreading Google Translate results and without playing the game, but at least it was complete (and issues are continuing to be fixed as discovered)
+    - The 0.502 executable was decompiled, cleaned up, and the language system was rewritten for easy editing
+    - The source code was dropped as .zip file
+- (Mar 2019) Various fixes and improvements are made and released as .zip files + source
+    - Main change is Turbo button, rest are bugfixes (existing, new, from decompilation) and text fixes.
+    - Development goes dark as it shifts to less-exciting implementation of the OpenGL engine and the map editor
+- (Jul 2019) The map editor is released
+    - Implemented using OpenGL since the original DirectX9 engine is poorly understood
+    - OpenGL is also implemented into the game, and becomes the default since it can be maintained
+- (Jul-Dec 2019) Anon A recreates additional postgame/sidequest bosses from twitter teasers/dev streams
+    - Integrated into project, and passed along massive amount of research on teased content and resources
+- (Jul-Dec 2019) Another anon (Anon C) looks for walkthrough, finds original team's planning document
+    - Contains properly-translated text for all 0.502 content
+    - Contains raw Japanese and partial translations of 0.503-0.504 content
+- (Dec 19 2019) Anon B releases 0.503e, implementing the 2nd-to-last boss fight and the story/cutscenes through the credits and postgame teaser, as found in Anon A's research and Anon C's discovery
+- (Dec-Jan 2020) 'Official' GitHub repo created by Anon B for releases and better collaboration than .zip files
+    - Bugfixes, etc., addition of XInput controller support
+- (Jan 10 2020) GitHub repo removed following Capcom DMCA takedown with no details of potentially-infringing materials
+    - Repo immediately reuploaded at Gitgud
+- (Jan 2020) Suspect sprites and references removed, replaced with programmer art
+    - Original assets (.tcd files) still out in the wild through reuploads
+    - Rehosted on GitHub, no further issues yet
+- (2020) 2020
+    - Work being done on postgame (please excuse casual knowledge of both settings and mspaint-level spriting "skills")
